@@ -1,0 +1,20 @@
+# Build
+bin/
+obj/
+
+# User-specific
+*.user
+
+# VSCode / Rider / IDE çöpü
+.vscode/
+.idea/
+
+# HTTP test dosyasý
+*.http
+
+# config örnekleme
+appsettings.json
+appsettings.Development.json
+
+# Dotnet environment
+*.db
